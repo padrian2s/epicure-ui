@@ -1,0 +1,13 @@
+[project]
+name = "epicure-ui"
+version = "0.1.0"
+description = "Interactive Streamlit UI for the Epicure food-ingredient embeddings (arXiv:2605.22391). Multi-ingredient match finder, top-K pairings across the three sibling models, SLERP direction arithmetic, mode-atlas browser, 2D projection — plus Romanian translations for all 1790 ingredients."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "scikit-learn>=1.8.0",
+    "streamlit>=1.57.0",
+    "umap-learn>=0.5.12",
+]

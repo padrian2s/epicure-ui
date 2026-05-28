@@ -1,0 +1,16 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# Tooling caches
+.serena/
+.playwright-mcp/
+
+# Local screenshots from verification runs
+*.png
+
+# OS
+.DS_Store
